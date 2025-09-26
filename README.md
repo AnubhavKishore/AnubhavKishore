@@ -30,27 +30,27 @@
 </table>
 
 <h2>⚡ Where to find me</h2>
-<p><a target="_blank" href="https://x.com/AMAN1266331" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" /></a>
-<a target="_blank" href="https://www.linkedin.com/in/aman-kumar-4165071b8/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.instagram.com/amankr010/" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
-<a target="_blank" href="https://www.youtube.com/@AMANCOE" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="youtube" /></a></p>
+<p><a target="_blank" href="" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" /></a>
+<a target="_blank" href="https://www.linkedin.com/in/anubhav-kishore-72444425a/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
+<a target="_blank" href="" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
+<a target="_blank" href="" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="youtube" /></a></p>
 
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=amank010&show_icons=true&locale=en" alt="amank010" />
+      <img src="https://github-readme-stats.vercel.app/api?username=AnubhavKishore&show_icons=true&locale=en" alt="AnubhavKishore" />
     </td>
     <td>
-      <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=amank010&" alt="amank010" /> -->
-   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=amank010" alt="GitHub Streak" /></a>
+      <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnubhavKishore&" alt="amank010" /> -->
+   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=AnubhavKishore" alt="GitHub Streak" /></a>
   </td>
   </tr>
 </table>
 
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=amank010" alt="amank010" /></a></p>
+<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AnubhavKishore" alt="" /></a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amank010/amank010/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amank010/amank010/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/amank010/amank010/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnubhavKishore/amank010/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amank010/AnubhavKishore/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/AnubhavKishore/AnubhavKishore/output/github-snake.svg" />
 </picture>
